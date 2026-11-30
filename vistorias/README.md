@@ -140,3 +140,8 @@ Códigos de campo: Material 1, Pintura 2, Cor 3, Funcionamento 4, Marca 5, Estad
   espelhos, persianas, luminárias); cômodos grandes divididos entre 2 ou 3 fortes por grupo de painéis (paredes/pisos × móveis);
   até 3 rodadas de zoom com 12 fotos. Os 4 elevadores e as janelas (alumínio branco) conferidos entre cômodos. Marcas fora da lista:
   ThyssenKrupp (elevadores), Gallant (bicicleta), Bticino (interruptor), Renna (tomada).
+- 239 (Edgar Werner 1201, 30/11): 12 cômodos, 199 itens, 193 preenchidos, 917 gravações sem erro; 13 criados (7 na Área Técnica, que
+  veio sem itens; cabeceiras nos Quartos 7, 9 e 11, painel amadeirado na Sala, prendedor de porta no Quarto 11, rede de proteção no
+  Quarto 9 como "plástico"). Sem foto, só com nota: espelho dos Quartos 9 e 11, saboneteira e porta shampoo dos Banheiros 10 e 12.
+  Quantidade 1 no sistema e mais nas fotos (só na nota): criados-mudos do Quarto 7, banquetas da Cozinha (3), colchão e cama do Quarto 9.
+  Rodado com o Agent tool (20 agentes ao mesmo tempo); suspeitos do leve passados ao forte do mesmo cômodo com SendMessage.

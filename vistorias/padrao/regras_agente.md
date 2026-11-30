@@ -24,6 +24,7 @@ campos: preencha Material, Cor, Estado (e Avarias, se houver) normalmente — o 
   couro, courino, tecido, Tecido estofado, tecido com espuma, espuma tipo box, tela de lcd, metal com vidro, Papel de parede.
   Parede revestida de papel de parede (inclusive texturizado): Material "Papel de parede" (existe no sistema; não use alvenaria nem vinílico).
   Piso: a lista do site também tem cerâmica, cimento bruto (contrapiso, bloco de concreto), Cimento Queimado, Madeira.
+  Rede de proteção (nylon): Material "plástico" — crie o item quando houver rede na janela/sacada.
 - **Cor**: Branca, bege, prata, preta, cinza, bronze, marrom, rosa, dourado, azul, verde, vermelha (feminino; só "Branca" com maiúscula), e "Amarelo", "roxo" (lilás) assim, como na lista da Parede.
   Parede colorida: grave a cor no campo (ex.: "Branca, Amarelo"), não só na nota.
   Janela fotografada contra a luz: a esquadria branca sai escura na foto — olhe o perfil iluminado antes de gravar "preta" ou "cinza".
