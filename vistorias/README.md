@@ -7,6 +7,7 @@
 | `ferramentas/preparar.py <vis>` | Lê a vistoria, separa itens pendentes por cômodo, classifica padrão/atenção, baixa miniaturas e monta painéis. Somente leitura. |
 | `ferramentas/zoom.py <vis> <idx> n:k ...` | Foto original em grade 2x2 (até 4 por imagem), com recorte opcional `n:k@x0,y0,x1,y1`. |
 | `ferramentas/gravar.py <vis> <res.json>` | Grava um cômodo (detalhes, campos que faltam, notas, itens novos) e confere relendo do sistema. `--simular` não grava. |
+| `ferramentas/checa_regras.py <vis> <res.json> [--novo] [--sem-energia]` | Trava rodada antes do `gravar.py` quando o Eduardo pede regras especiais (imóvel novo: Estado "Novo"/"Pintura nova"; sem energia: "não testado"). Saída 3 = agente corrige o JSON. |
 | `ferramentas/status.py <vis>` | Situação por cômodo direto do sistema; `--detalhe` lista os valores. |
 | `ferramentas/reparar_opcoes.py <vis> --data AAAA-MM-DD` | Regrava (mesmos valores) campos gravados sem a lista de opções, para o app voltar a mostrar as opções. |
 | `ferramentas/workflow_preencher.js` | Workflow: um cômodo por vez, leve + forte em paralelo, reavaliação dos suspeitos. |
@@ -56,6 +57,10 @@ Códigos de campo: Material 1, Pintura 2, Cor 3, Funcionamento 4, Marca 5, Estad
   leve gravou por engano no Elevador, item de atenção, e o forte já não pôde corrigir sem ok).
 - Vários agentes criando itens ao mesmo tempo: o registro `novos_itens.json` é gravado com trava (sem ela um agente podia apagar o
   registro do outro, e o item sairia duplicado quando o outro rodasse de novo).
+- Pedido especial do Eduardo (imóvel novo, sem energia...): escreva as regras num `trabalho/<vis>/regras_<vis>.md` curto, que os
+  agentes leem na rodada 1, e ponha `checa_regras.py` no comando de gravação deles. Na 240 a trava pegou agentes leves gravando
+  "funcionando" em tomada/interruptor. Parede toda revestida (porcelanato, sem pintura) fica "Novo", não "Pintura nova".
+- "Acrílico" (termo da lista de Pintura) é aceito pelo `gravar.py` no Material: na 240 uma banheira saiu "Acrílico" e outra "plástico".
 - Limite de uso de 5 h: com ~20 agentes fortes em paralelo ele estourou duas vezes na 238. O que já foi gravado fica no sistema; depois
   do reinício retome cada agente com SendMessage (continua com o contexto) e confira os `res_*.json` com `gravar.py --simular`
   (tudo "pulado" = já gravado).
@@ -145,3 +150,9 @@ Códigos de campo: Material 1, Pintura 2, Cor 3, Funcionamento 4, Marca 5, Estad
   Quarto 9 como "plástico"). Sem foto, só com nota: espelho dos Quartos 9 e 11, saboneteira e porta shampoo dos Banheiros 10 e 12.
   Quantidade 1 no sistema e mais nas fotos (só na nota): criados-mudos do Quarto 7, banquetas da Cozinha (3), colchão e cama do Quarto 9.
   Rodado com o Agent tool (20 agentes ao mesmo tempo); suspeitos do leve passados ao forte do mesmo cômodo com SendMessage.
+- 240 (One Tower 3802, entrada, 30/11): 16 cômodos, 234 itens, 233 preenchidos, 1089 gravações sem erro; 13 criados (6 prendedores
+  de porta, 2 luminárias, 2 registros, ar do Quarto 13, balcão da Sala, rodapés da Área Gourmet). **Imóvel novo, nunca habitado, e sem
+  energia** (pedido do Eduardo): Estado "Novo" em tudo e "Pintura nova" em parede/teto/porta/rodapé pintados; Funcionamento "não
+  testado" nos elétricos, como na 232. As fotos mostram tela do interfone acesa e campainha com som no vídeo: avisado ao Eduardo.
+  Espelho do Quarto 11 sem foto, só com nota. Parede do Banheiro 6 é toda de porcelanato e ficou "Pintura nova" (regra corrigida
+  depois; trocar para "Novo" só com ok). Duas levas de agentes (cômodos 1–10 e 11–16), trava `checa_regras.py` antes de gravar.
