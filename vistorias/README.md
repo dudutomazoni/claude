@@ -156,3 +156,10 @@ Códigos de campo: Material 1, Pintura 2, Cor 3, Funcionamento 4, Marca 5, Estad
   testado" nos elétricos, como na 232. As fotos mostram tela do interfone acesa e campainha com som no vídeo: avisado ao Eduardo.
   Espelho do Quarto 11 sem foto, só com nota. Parede do Banheiro 6 é toda de porcelanato e ficou "Pintura nova" (regra corrigida
   depois; trocar para "Novo" só com ok). Duas levas de agentes (cômodos 1–10 e 11–16), trava `checa_regras.py` antes de gravar.
+- 242 (Condomínio Caledônia Casa 2B09, entrada, 02/12): 17 cômodos (4 áreas externas, piscina, deck com lagoa), 255 itens, 251
+  preenchidos, 1300 gravações sem erro; 13 criados (6 na Despensa, que veio sem itens; TV na Sala, adega Philco e bebedouro ×2 na
+  Cozinha, banco no Corredor 7, registros nos Banheiros 12 e 14, puff de corda no deck). Sem foto, só com nota: espelho da Cozinha,
+  chuveiro do Lavabo, armário do Quarto 10; saboneteira do Banheiro 12 não identificada. Muitos tipos criados no app (Elevador, camera,
+  Jardim, Deck, Lagoa, Balanço, Guarda Sol...) preenchidos normalmente. Cor "laranja" existe na lista (móveis de corda). Janela da
+  Cozinha gravada "cinza" pelo leve; o forte viu branca no zoom (trocar só com ok). Agent tool: 15 leves + 5 fortes grandes primeiro;
+  os outros fortes saíram com as suspeitas do leve já no prompt (sem rodada extra).
