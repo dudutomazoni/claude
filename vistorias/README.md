@@ -163,3 +163,10 @@ Códigos de campo: Material 1, Pintura 2, Cor 3, Funcionamento 4, Marca 5, Estad
   Jardim, Deck, Lagoa, Balanço, Guarda Sol...) preenchidos normalmente. Cor "laranja" existe na lista (móveis de corda). Janela da
   Cozinha gravada "cinza" pelo leve; o forte viu branca no zoom (trocar só com ok). Agent tool: 15 leves + 5 fortes grandes primeiro;
   os outros fortes saíram com as suspeitas do leve já no prompt (sem rodada extra).
+- 244 (Infinity Coast 5402, saída, 02/12): 13 cômodos, 229 itens, 228 preenchidos, ~1070 gravações sem erro; 15 criados (10 na Área
+  Técnica, que veio sem itens, inclusive 4 condensadoras Electrolux; duchas higiênicas nos Banheiros 10 e 13, torneira gourmet na Sala,
+  lixeira embutida na Cozinha, rede de proteção na Área de serviço). Porta papel do Lavabo 5 sem foto, só com nota. Água empoçada no
+  gabinete do Banheiro 8, sob o sifão (possível vazamento). Janelas contra a luz conferidas no zoom: todas brancas. Agent tool: 12 leves
+  + 8 fortes (Sala dividida em 3 por grupo de painéis), depois 7 fortes com as suspeitas do leve no prompt; suspeitas dos cômodos já
+  em andamento passadas ao forte do mesmo cômodo com SendMessage. Nessa mensagem não proíba itens novos: o forte viu a rede de
+  proteção e só a criou num segundo pedido.
