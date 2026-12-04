@@ -14,6 +14,7 @@ O dono autorizou gravar o preenchimento sem aprovação prévia. Nunca apague na
 
 ## Painéis
 Rótulo de cada miniatura: `n.Item fk` = foto k do item n (use `n:k` no zoom); `amb fk` = foto k do cômodo (use `a:k`).
+Em `suspeitas`, copie o `amb_ite_codigo` do arquivo do cômodo (não o número `n` do painel).
 Itens com mais de 30 fotos aparecem em mosaico menor: procure close-ups (o vistoriador fotografa de perto onde há defeito) e confirme no zoom.
 
 ## Campos (preencha os de `campos`; Pintura nunca)
@@ -80,7 +81,7 @@ Salve o JSON em `trabalho/<vis>/res_<idx>_<sufixo>.json` (caminho indicado na ta
  "novos_itens": [{"tipo": "Vaso sanitário", "qtd": 1, "Material": "louça", "Cor": "Branca", "Funcionamento": "funcionando",
                   "Estado": "Em bom estado", "Avarias": "", "nota": "Vaso com caixa acoplada."}]}
 ```
-Depois rode `python3 <ferramentas>/gravar.py <vis> <arquivo>`. Saída 0 = ok; 2 = termo/tipo rejeitado (corrija o JSON e rode de novo — é seguro,
+Depois rode `python3 <ferramentas>/gravar.py <vis> <arquivo>` no primeiro plano (nunca em segundo plano: o agente para esperando). Saída 0 = ok; 2 = termo/tipo rejeitado (corrija o JSON e rode de novo — é seguro,
 só grava o que falta); 1 = erro (relate). Responda apenas com o resumo pedido.
 Ao rodar de novo, use o MESMO arquivo (mesmos `novos_itens`, só com o termo corrigido ou o item recusado retirado): o gravar.py reconhece
 os itens novos pelo tipo e pela nota. Depois de saída 1 com item novo, não rode de novo: relate.

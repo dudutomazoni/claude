@@ -170,3 +170,9 @@ Códigos de campo: Material 1, Pintura 2, Cor 3, Funcionamento 4, Marca 5, Estad
   + 8 fortes (Sala dividida em 3 por grupo de painéis), depois 7 fortes com as suspeitas do leve no prompt; suspeitas dos cômodos já
   em andamento passadas ao forte do mesmo cômodo com SendMessage. Nessa mensagem não proíba itens novos: o forte viu a rede de
   proteção e só a criou num segundo pedido.
+- 245 (Camboriú Boulevard 1305, entrada, 04/12): 9 cômodos, 113 itens preenchidos, 502 gravações sem erro; 5 criados (saída de ar
+  na Cozinha; registro e sifão nos Banheiros 7 e 9). Apartamento vazio. Esquadrias pretas de verdade (janelas dos quartos e banheiros,
+  porta da sacada, guarda-corpo, box), conferidas no zoom. Dois ralos em cada banheiro (grelha branca fora do box e ralo oculto preto
+  dentro), anotado na nota. Portas ainda com filme plástico. Agent tool: 9 leves + 9 fortes; 7 suspeitas do leve passadas ao forte do
+  mesmo cômodo com SendMessage. O leve do Banheiro 7 mandou o código errado da janela (o forte percebeu) e o forte do Banheiro 9 rodou
+  o gravar.py em segundo plano e parou esperando: regras dos agentes ajustadas.
