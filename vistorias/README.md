@@ -176,3 +176,13 @@ Códigos de campo: Material 1, Pintura 2, Cor 3, Funcionamento 4, Marca 5, Estad
   dentro), anotado na nota. Portas ainda com filme plástico. Agent tool: 9 leves + 9 fortes; 7 suspeitas do leve passadas ao forte do
   mesmo cômodo com SendMessage. O leve do Banheiro 7 mandou o código errado da janela (o forte percebeu) e o forte do Banheiro 9 rodou
   o gravar.py em segundo plano e parou esperando: regras dos agentes ajustadas.
+- 246 (Torres da Brava 2904 Torre Sirena, entrada, 04/12): 11 cômodos, 164 itens preenchidos, ~760 gravações sem erro; 7 criados
+  (6 na Área Técnica, que veio sem itens, sem condensadora nas fotos, só a tubulação; rodapés na Área de serviço). **Apartamento novo
+  e mobiliado** (pedido do Eduardo): Estado "Novo" em tudo e "Pintura nova" em todas as paredes e tetos (`regras_246.md` +
+  `checa_regras.py --novo`). Esquadrias de alumínio bronze (marrom bem escuro) no apartamento todo, conferidas no zoom; janelas dos
+  Quartos 7 e 9, do Banheiro 10 e a persiana do Quarto 7 saíram "preta" (trocar só com ok). Persianas sem foto própria avaliadas
+  pela caixa sobre a janela. Agent tool: 11 fortes + 10 leves. **Lições:** (1) `SendMessage` para um agente que está rodando um
+  comando joga esse comando para segundo plano, e o agente para esperando (provável causa do caso da 245); mande as suspeitas de
+  preferência a fortes que já terminaram (eles retomam com o contexto). (2) O Bash corta em 2 min: o gravar.py da Cozinha
+  (82 gravações) foi para segundo plano sozinho; regra dos agentes agora pede `timeout: 600000`. (3) Anote o agentId de cada
+  cômodo ao lançar: aqui 3 suspeitas foram para o forte de outro cômodo (deu certo porque a mensagem tinha códigos e caminhos completos).
