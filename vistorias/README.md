@@ -186,3 +186,9 @@ Códigos de campo: Material 1, Pintura 2, Cor 3, Funcionamento 4, Marca 5, Estad
   preferência a fortes que já terminaram (eles retomam com o contexto). (2) O Bash corta em 2 min: o gravar.py da Cozinha
   (82 gravações) foi para segundo plano sozinho; regra dos agentes agora pede `timeout: 600000`. (3) Anote o agentId de cada
   cômodo ao lançar: aqui 3 suspeitas foram para o forte de outro cômodo (deu certo porque a mensagem tinha códigos e caminhos completos).
+- 247 (Ed Ilha do Coral 109, entrada, 04/12): 7 cômodos, 103 itens preenchidos, 508 gravações sem erro; 4 criados (refletor, torneira
+  e ralo na Área externa; registro no Banheiro). Interruptor da Cozinha sem foto própria, achado na foto do balcão da pia. Marca
+  Telemaster do interfone não existe na lista. Vidro da janela do Banheiro trincado. Armários da Cozinha em MDF amadeirado bem claro
+  (branco-acinzentado) gravados "Branca", com nota. Agent tool: 6 leves + 8 fortes (Sala em 2: estrutura × móveis); 4 suspeitas do
+  leve passadas por SendMessage ao forte do mesmo cômodo ainda rodando: no Banheiro o gravar.py foi para segundo plano (lição 1 da
+  246), e o agente continuou sozinho quando a gravação terminou.
