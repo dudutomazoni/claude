@@ -9,6 +9,7 @@
 | `ferramentas/gravar.py <vis> <res.json>` | Grava um cômodo (detalhes, campos que faltam, notas, itens novos) e confere relendo do sistema. `--simular` não grava. |
 | `ferramentas/checa_regras.py <vis> <res.json> [--novo] [--sem-energia]` | Trava rodada antes do `gravar.py` quando o Eduardo pede regras especiais (imóvel novo: Estado "Novo"/"Pintura nova"; sem energia: "não testado"). Saída 3 = agente corrige o JSON. |
 | `ferramentas/status.py <vis>` | Situação por cômodo direto do sistema; `--detalhe` lista os valores. |
+| `ferramentas/sem_energia.py <vis> [--simular]` | Imóvel sem energia avisado depois do preenchimento: troca **só** o Funcionamento dos itens elétricos já preenchidos para "não testado" (gravar.py `--sobrescrever`, um JSON por cômodo só com esse campo). Precisa do ok do Eduardo. |
 | `ferramentas/reparar_opcoes.py <vis> --data AAAA-MM-DD` | Regrava (mesmos valores) campos gravados sem a lista de opções, para o app voltar a mostrar as opções. |
 | `ferramentas/workflow_preencher.js` | Workflow: um cômodo por vez, leve + forte em paralelo, reavaliação dos suspeitos. |
 | `padrao/regras_agente.md` | Regras e vocabulário curtos para os agentes. |
@@ -61,6 +62,8 @@ Códigos de campo: Material 1, Pintura 2, Cor 3, Funcionamento 4, Marca 5, Estad
   agentes leem na rodada 1, e ponha `checa_regras.py` no comando de gravação deles. Na 240 a trava pegou agentes leves gravando
   "funcionando" em tomada/interruptor. Parede toda revestida (porcelanato, sem pintura) fica "Novo", não "Pintura nova".
 - "Acrílico" (termo da lista de Pintura) é aceito pelo `gravar.py` no Material: na 240 uma banheira saiu "Acrílico" e outra "plástico".
+- Imóvel sem energia avisado **depois** do preenchimento (248): `sem_energia.py <vis>` troca só o Funcionamento dos elétricos
+  já gravados (rode antes com `--simular`); para os agentes que ainda vão gravar, `regras_<vis>.md` + `checa_regras.py --sem-energia`.
 - Limite de uso de 5 h: com ~20 agentes fortes em paralelo ele estourou duas vezes na 238. O que já foi gravado fica no sistema; depois
   do reinício retome cada agente com SendMessage (continua com o contexto) e confira os `res_*.json` com `gravar.py --simular`
   (tudo "pulado" = já gravado).
@@ -192,3 +195,10 @@ Códigos de campo: Material 1, Pintura 2, Cor 3, Funcionamento 4, Marca 5, Estad
   (branco-acinzentado) gravados "Branca", com nota. Agent tool: 6 leves + 8 fortes (Sala em 2: estrutura × móveis); 4 suspeitas do
   leve passadas por SendMessage ao forte do mesmo cômodo ainda rodando: no Banheiro o gravar.py foi para segundo plano (lição 1 da
   246), e o agente continuou sozinho quando a gravação terminou.
+- 248 (Ed Rio Grande do Sul, entrada, 09/12): 8 cômodos, 138 itens, 137 preenchidos, 676 gravações sem erro; 3 criados (painel de TV
+  amadeirado na Sala, guarda-corpo de vidro e alumínio na Sacada, ar condicionado portátil De'Longhi guardado no gabinete da mesa do
+  Quarto 5: conferir se é do imóvel). Interruptor da Área de serviço sem foto, só com nota. **Imóvel sem energia**, avisado pelo Eduardo
+  depois que os agentes já tinham gravado: 32 elétricos trocados para "não testado" com o `sem_energia.py` (novo). Tomada da Cozinha
+  sem placa, com fios aparentes; soleira do Banheiro 6 trincada; espelho do Banheiro 6 com oxidação na borda; pintura descascando nas
+  molduras (boiserie) das paredes da Sala. Banquetas da Cozinha: 2 nas fotos, quantidade 1 no sistema (só na nota). Agent tool: 8 leves
+  + 9 fortes (Sala em 2: estrutura × parede/teto); 11 suspeitas dos leves passadas por SendMessage ao forte do mesmo cômodo já parado.
