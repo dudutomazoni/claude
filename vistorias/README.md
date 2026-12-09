@@ -202,3 +202,12 @@ Códigos de campo: Material 1, Pintura 2, Cor 3, Funcionamento 4, Marca 5, Estad
   sem placa, com fios aparentes; soleira do Banheiro 6 trincada; espelho do Banheiro 6 com oxidação na borda; pintura descascando nas
   molduras (boiserie) das paredes da Sala. Banquetas da Cozinha: 2 nas fotos, quantidade 1 no sistema (só na nota). Agent tool: 8 leves
   + 9 fortes (Sala em 2: estrutura × parede/teto); 11 suspeitas dos leves passadas por SendMessage ao forte do mesmo cômodo já parado.
+- 249 (Infinity Coast 1902, saída, 09/12): 14 cômodos, 237 itens, 233 preenchidos, 1101 gravações sem erro; 11 criados (6 na Área
+  Técnica, que veio sem itens, sem condensadora nem teto nas fotos; cuba, torneira e painel amadeirado no balcão/parede da Sala;
+  registros nos Banheiros 12 e 14). Sem foto, só com nota: ralo da Cozinha, janela do Banheiro 6, porta papel dos Banheiros 10 e 12.
+  Para trocar só com ok: janela da Despensa gravada "marrom" pelo leve por palpite (o forte viu branca); espelho do Banheiro 6
+  "preta"/"Em bom estado" (moldura espelhada, borda de baixo descascada e lascada; Avarias e nota, que estavam vazias, gravadas sem
+  `--sobrescrever`). Pontos com aspecto de mofo: persianas da Cozinha e da Área de serviço, voal da Sala, tetos da Área de serviço e
+  do Banheiro 12. Interfone também na parede da Cozinha (não criado: já existe na Sala). Agent tool: 13 leves + 17 fortes (Sala em 3:
+  estrutura × parede/teto × móveis; Cozinha em 2); 7 suspeitas dos leves, 2 no prompt do forte lançado depois e 5 por SendMessage a
+  fortes já parados (todas resolvidas sem rodada extra).

@@ -29,6 +29,7 @@ campos: preencha Material, Cor, Estado (e Avarias, se houver) normalmente — o 
 - **Cor**: Branca, bege, prata, preta, cinza, bronze, marrom, rosa, dourado, azul, verde, vermelha (feminino; só "Branca" com maiúscula), e "Amarelo", "roxo" (lilás) assim, como na lista da Parede; "laranja" também existe.
   Parede colorida: grave a cor no campo (ex.: "Branca, Amarelo"), não só na nota.
   Janela fotografada contra a luz: a esquadria branca sai escura na foto — olhe o perfil iluminado antes de gravar "preta" ou "cinza".
+  Luz amarelada deixa o perfil branco bege/marrom. Agente leve: cor ou material no palpite vai para "suspeitas", nunca para o JSON.
 - **Funcionamento**: "funcionando" (padrão: os testes são do vistoriador). Se a FOTO mostrar defeito: "não funcionando" ou "funcionando parcialmente".
 - **Marca**: só se legível na foto (Midea, Samsung, LG, Electrolux, Brastemp, Consul, Fischer, Agratto, Gree, Rinnai, Intelbrás, Deca, Docol, Lorenzetti, Tramontina...).
 - **Estado**: "Em bom estado" ou "Em estado regular" (regular = avarias relevantes ou espalhadas).
