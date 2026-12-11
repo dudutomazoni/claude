@@ -214,7 +214,8 @@ Códigos de campo: Material 1, Pintura 2, Cor 3, Funcionamento 4, Marca 5, Estad
 - 250 (Phoenix Tower, mobiliado, 11/12): 13 cômodos, 236 itens, 230 preenchidos, ~1110 gravações sem erro; 19 criados (11 na Área
   Técnica, que veio sem itens: 4 condensadoras com marca LG lida em uma só, aquecedor a gás Rinnai, guarda-corpo, 3 saídas de ar...;
   puff de couro na Sala; prendedores de porta no Quarto 7 e nos Banheiros 6 e 13; registros nos Banheiros 8, 10 e 13; sifão no
-  Banheiro 10). Sem foto, só com nota: televisões dos Quartos 7 e 9 (nas fotos o painel aparece sem TV), ducha, saboneteira e porta
+  Banheiro 10). O Eduardo confirmou que as bancadas são de mármore: Material do Balcão da pia dos Banheiros 6, 8, 10 e 13
+  (agentes tinham gravado quartzo/porcelanato) trocado com `gravar.py --sobrescrever`, só esse campo. Sem foto, só com nota: televisões dos Quartos 7 e 9 (nas fotos o painel aparece sem TV), ducha, saboneteira e porta
   shampoo do Banheiro 10, interruptor do Closet. Janelas contra a luz conferidas no zoom: todas brancas. A observação geral da
   vistoria veio do app com texto de teste ("qweqwe ... 213213123123 ..."): avisado ao Eduardo, não mexido. Agent tool: 12 leves +
   18 fortes (Sala em 3, Cozinha e Quartos 7 e 9 em 2); 1ª leva 12 leves + 8 fortes, 2ª leva 10 fortes com as suspeitas do leve no
