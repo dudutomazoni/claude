@@ -211,3 +211,13 @@ Códigos de campo: Material 1, Pintura 2, Cor 3, Funcionamento 4, Marca 5, Estad
   do Banheiro 12. Interfone também na parede da Cozinha (não criado: já existe na Sala). Agent tool: 13 leves + 17 fortes (Sala em 3:
   estrutura × parede/teto × móveis; Cozinha em 2); 7 suspeitas dos leves, 2 no prompt do forte lançado depois e 5 por SendMessage a
   fortes já parados (todas resolvidas sem rodada extra).
+- 250 (Phoenix Tower, mobiliado, 11/12): 13 cômodos, 236 itens, 230 preenchidos, ~1110 gravações sem erro; 19 criados (11 na Área
+  Técnica, que veio sem itens: 4 condensadoras com marca LG lida em uma só, aquecedor a gás Rinnai, guarda-corpo, 3 saídas de ar...;
+  puff de couro na Sala; prendedores de porta no Quarto 7 e nos Banheiros 6 e 13; registros nos Banheiros 8, 10 e 13; sifão no
+  Banheiro 10). Sem foto, só com nota: televisões dos Quartos 7 e 9 (nas fotos o painel aparece sem TV), ducha, saboneteira e porta
+  shampoo do Banheiro 10, interruptor do Closet. Janelas contra a luz conferidas no zoom: todas brancas. A observação geral da
+  vistoria veio do app com texto de teste ("qweqwe ... 213213123123 ..."): avisado ao Eduardo, não mexido. Agent tool: 12 leves +
+  18 fortes (Sala em 3, Cozinha e Quartos 7 e 9 em 2); 1ª leva 12 leves + 8 fortes, 2ª leva 10 fortes com as suspeitas do leve no
+  prompt; suspeitas de Sala, Cozinha e Área de serviço por SendMessage aos fortes já parados. **Lição:** o forte de estrutura (sem
+  permissão para criar itens) viu um prendedor de porta que o forte de móveis não criou; peça "objetos não cadastrados vistos" no
+  resumo dos fortes divididos e crie depois por SendMessage a quem viu.
