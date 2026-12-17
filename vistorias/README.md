@@ -6,7 +6,7 @@
 | `ferramentas/pleno.py` | Cliente da API: token, relogin automático, retry, cache da lista de termos. |
 | `ferramentas/preparar.py <vis>` | Lê a vistoria, separa itens pendentes por cômodo, classifica padrão/atenção, baixa miniaturas e monta painéis. Somente leitura. |
 | `ferramentas/zoom.py <vis> <idx> n:k ...` | Foto original em grade 2x2 (até 4 por imagem), com recorte opcional `n:k@x0,y0,x1,y1`. |
-| `ferramentas/gravar.py <vis> <res.json>` | Grava um cômodo (detalhes, campos que faltam, notas, itens novos) e confere relendo do sistema. `--simular` não grava. |
+| `ferramentas/gravar.py <vis> <res.json>` | Grava um cômodo (detalhes, campos que faltam, notas, itens novos) e confere relendo do sistema. `--simular` não grava. Ajustes pedidos pelo Eduardo (com `--sobrescrever`): `"nota_trocar"` edita a nota que o item já tem; `"limpar": ["Avarias"]` esvazia um campo. |
 | `ferramentas/checa_regras.py <vis> <res.json> [--novo] [--sem-energia]` | Trava rodada antes do `gravar.py` quando o Eduardo pede regras especiais (imóvel novo: Estado "Novo"/"Pintura nova"; sem energia: "não testado"). Saída 3 = agente corrige o JSON. |
 | `ferramentas/status.py <vis>` | Situação por cômodo direto do sistema; `--detalhe` lista os valores. |
 | `ferramentas/sem_energia.py <vis> [--simular]` | Imóvel sem energia avisado depois do preenchimento: troca **só** o Funcionamento dos itens elétricos já preenchidos para "não testado" (gravar.py `--sobrescrever`, um JSON por cômodo só com esse campo). Precisa do ok do Eduardo. |
@@ -34,6 +34,8 @@ abaixo não mudaram). O `login.js` captura o token no endereço que o site estiv
 | Criar campos do item novo (já com valores) | `POST detalheDescricao/storeMultiple` `[{...corpo do site..., uniqId}]` e depois o PUT de cada campo marcado |
 | Vídeos | `videos[].path` (mp4) em itens e cômodos; quadros e som extraídos com ffmpeg pelo `preparar.py` |
 | Nota de item / de cômodo | `POST nota/store` `{amb_ite_codigo | amb_codigo, not_descricao:"<p>texto</p>", not_ordem}` |
+| Editar texto de nota (só com ok; achado no código do site em 17/12/2026) | `PUT nota/{not_codigo}/update` `{not_descricao:"<p>texto</p>"}` (`gravar.py`, `"nota_trocar"`) |
+| Esvaziar campo (só com ok) | o mesmo `PUT detalheDescricao/{id}/update` com `tip_det_des_codigo_array: []` e a lista completa em `descricoes` (`gravar.py`, `"limpar"`) |
 | Apagar item (só com ok) | `DELETE ambienteItem/{id}/destroy` |
 | Dados gerais da vistoria (só com ok) | `PUT vistoria/{vis}/update` com só os campos a mudar (ex.: `vis_observacoes`) |
 | Inconformidade (só com ok) | `POST inconformidade/store` |
@@ -222,3 +224,9 @@ Códigos de campo: Material 1, Pintura 2, Cor 3, Funcionamento 4, Marca 5, Estad
   prompt; suspeitas de Sala, Cozinha e Área de serviço por SendMessage aos fortes já parados. **Lição:** o forte de estrutura (sem
   permissão para criar itens) viu um prendedor de porta que o forte de móveis não criou; peça "objetos não cadastrados vistos" no
   resumo dos fortes divididos e crie depois por SendMessage a quem viu.
+- 251 (Infinity Coast 5402, entrada, ajustes em 17/12): a pedido do Eduardo, os 4 ares (Sala, Quartos 8, 10 e 12) "Em bom estado"
+  com a nota "Split com controle remoto. Limpeza foi realizada." (o do Quarto 12 tinha "Gotejamento": Avarias esvaziado);
+  fogão sem os estalos ("Cooktop a gás de 5 bocas."). Cadeiras e sofá da Sala **higienizados**: as manchas grandes eram tecido
+  úmido da higienização (bordas irregulares); notas com "Higienização foi realizada"; sofá passou a "Em bom estado" com só o que
+  é avaria de verdade (fio solto na costura, pontinhos escuros no braço); cadeiras bege trocaram "manchas" por "riscos" (couro
+  das costas). Notas editadas com `nota_trocar` (antes o gravar.py só sabia acrescentar outra nota).
