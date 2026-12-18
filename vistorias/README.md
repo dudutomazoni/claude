@@ -7,7 +7,7 @@
 | `ferramentas/preparar.py <vis>` | Lê a vistoria, separa itens pendentes por cômodo, classifica padrão/atenção, baixa miniaturas e monta painéis. Somente leitura. |
 | `ferramentas/zoom.py <vis> <idx> n:k ...` | Foto original em grade 2x2 (até 4 por imagem), com recorte opcional `n:k@x0,y0,x1,y1`. |
 | `ferramentas/gravar.py <vis> <res.json>` | Grava um cômodo (detalhes, campos que faltam, notas, itens novos) e confere relendo do sistema. `--simular` não grava. Ajustes pedidos pelo Eduardo (com `--sobrescrever`): `"nota_trocar"` edita a nota que o item já tem; `"limpar": ["Avarias"]` esvazia um campo. |
-| `ferramentas/checa_regras.py <vis> <res.json> [--novo] [--sem-energia]` | Trava rodada antes do `gravar.py` quando o Eduardo pede regras especiais (imóvel novo: Estado "Novo"/"Pintura nova"; sem energia: "não testado"). Saída 3 = agente corrige o JSON. |
+| `ferramentas/checa_regras.py <vis> <res.json> [--novo] [--sem-energia] [--sem-sujeira]` | Trava rodada antes do `gravar.py` quando o Eduardo pede regras especiais (imóvel novo: Estado "Novo"/"Pintura nova"; sem energia: "não testado"; imóvel que vai ser limpo: nada de sujeira em Avarias e notas). Saída 3 = agente corrige o JSON. |
 | `ferramentas/status.py <vis>` | Situação por cômodo direto do sistema; `--detalhe` lista os valores. |
 | `ferramentas/sem_energia.py <vis> [--simular]` | Imóvel sem energia avisado depois do preenchimento: troca **só** o Funcionamento dos itens elétricos já preenchidos para "não testado" (gravar.py `--sobrescrever`, um JSON por cômodo só com esse campo). Precisa do ok do Eduardo. |
 | `ferramentas/reparar_opcoes.py <vis> --data AAAA-MM-DD` | Regrava (mesmos valores) campos gravados sem a lista de opções, para o app voltar a mostrar as opções. |
