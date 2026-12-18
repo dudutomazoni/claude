@@ -230,3 +230,10 @@ Códigos de campo: Material 1, Pintura 2, Cor 3, Funcionamento 4, Marca 5, Estad
   úmido da higienização (bordas irregulares); notas com "Higienização foi realizada"; sofá passou a "Em bom estado" com só o que
   é avaria de verdade (fio solto na costura, pontinhos escuros no braço); cadeiras bege trocaram "manchas" por "riscos" (couro
   das costas). Notas editadas com `nota_trocar` (antes o gravar.py só sabia acrescentar outra nota).
+- 255 (Brava Valley 1402 Bloco A, entrada, 18/12): 8 cômodos, 147 itens, 145 preenchidos, ~660 gravações sem erro; 6 criados (fechadura
+  digital e painel de TV ripado na Sala; janela preta, 2 saídas de ar e rodapés na Cozinha; saída de ar na Sacada). Ralo do Lavabo e
+  persiana do Quarto 7 sem foto, só com nota. **Imóvel vai ser limpo** (pedido do Eduardo, que põe isso no resumo): nada de sujeira
+  nos itens — `regras_255.md` + `checa_regras.py --sem-sujeira` (novo); conferido no fim com `status.py --detalhe`, nenhuma menção.
+  Esquadrias pretas de verdade (conferidas no zoom). Cortina/trilho da Cozinha são os mesmos da Sala (não criados). Geladeira
+  marcou 23 °C (Funcionamento vazio, nota para conferir). Agent tool: 8 leves + 10 fortes (Sala e Cozinha em 2: estrutura × móveis);
+  suspeitas dos leves e objetos vistos pelos fortes de estrutura passados por SendMessage aos fortes já parados.
