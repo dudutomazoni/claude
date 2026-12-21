@@ -237,3 +237,12 @@ Códigos de campo: Material 1, Pintura 2, Cor 3, Funcionamento 4, Marca 5, Estad
   Esquadrias pretas de verdade (conferidas no zoom). Cortina/trilho da Cozinha são os mesmos da Sala (não criados). Geladeira
   marcou 23 °C (Funcionamento vazio, nota para conferir). Agent tool: 8 leves + 10 fortes (Sala e Cozinha em 2: estrutura × móveis);
   suspeitas dos leves e objetos vistos pelos fortes de estrutura passados por SendMessage aos fortes já parados.
+- 256 (One Tower 2101, entrada, 21/12): 15 cômodos, 329 itens, 323 preenchidos, ~1610 gravações sem erro; 16 criados (fechadura
+  digital, caixas de som no forro e torneira gourmet na Sala; triturador InSinkErator como "Eletrodomésticos" na Cozinha; roteador no
+  Corredor; registros nos Banheiros e na Área de serviço; sifões nos Banheiros 9 e 15; prendedores de porta nos Quartos 8, 10 e 12).
+  Sem foto, só com nota: tomadas do Lavabo, do Corredor e do Quarto 8; colchões da Dependência e do Quarto 8 cobertos pela roupa de
+  cama; churrasqueira da Sala coberta pela capa. Janelas contra a luz conferidas no zoom: todas brancas. Banheira de hidromassagem do
+  Banheiro 13 gravada "plástico" (acrílico na nota). Agent tool: 15 leves + 15 fortes (Sala em 4, Cozinha e Quartos 10, 12 e 14 em 2),
+  1ª leva 15 leves + 5 fortes de estrutura, os outros fortes com as suspeitas do leve no prompt; objetos vistos pelos fortes de
+  estrutura criados por SendMessage aos fortes já parados. Aparelhos que vieram do app sem campos (ar e lava-louça da Cozinha, lava e
+  seca, adega, câmera) ficaram sem Funcionamento/Marca: completados no fim; `preparar.py` passou a pedir esses campos para aparelhos.
