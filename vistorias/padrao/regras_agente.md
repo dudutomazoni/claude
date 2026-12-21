@@ -20,6 +20,7 @@ Itens com mais de 30 fotos aparecem em mosaico menor: procure close-ups (o visto
 ## Campos (preencha os de `campos`; Pintura nunca)
 Todo item da tarefa precisa sair com pelo menos Material, Cor e Estado (se tiver foto). `"campos_novos": true` = o item veio do app sem
 campos: preencha Material, Cor, Estado (e Avarias, se houver) normalmente — o gravar.py cria os campos. Ter nota não dispensa os campos.
+Aparelho (ar, eletro, máquina, adega, câmera...) e item novo de aparelho: grave também Funcionamento e Marca (se legível), não só na nota.
 - **Material**: plástico, madeira, MDF, MDF embutido sob medida, porcelanato, Revestimento de porcelanato, gesso, led, metal, metal cromado, inox,
   alvenaria, esquadria de alumínio e vidro, vidro, vidro liso, vidro e alumínio, louça, Mármore, Granito, quartzo, alumínio, vinílico, laminado,
   couro, courino, tecido, Tecido estofado, tecido com espuma, espuma tipo box, tela de lcd, metal com vidro, Papel de parede.

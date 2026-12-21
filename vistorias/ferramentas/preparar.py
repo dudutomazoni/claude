@@ -24,6 +24,15 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import pleno  # noqa: E402
 
 CAMPOS = {1: 'Material', 2: 'Pintura', 3: 'Cor', 4: 'Funcionamento', 5: 'Marca', 6: 'Estado', 7: 'Avarias'}
+# itens que vêm do app sem campos e são aparelhos: pedir também Funcionamento e Marca (nomes sem acento, minúsculos)
+APARELHOS = ('ar condicionado', 'televis', 'maquina', 'frigobar', 'geladeira', 'eletrodom', 'lava', 'microondas',
+             'forno', 'fogao', 'depurador', 'coifa', 'adega', 'cervejeira', 'equipamento de som', 'roteador',
+             'aquecedor', 'camera', 'exaustor', 'interfone', 'campainha', 'ventilador', 'bebedouro', 'persiana eletr')
+
+
+def sem_acento(s):
+    import unicodedata
+    return ''.join(c for c in unicodedata.normalize('NFD', s) if unicodedata.category(c) != 'Mn')
 
 
 def espalhadas(n, k):
@@ -126,6 +135,9 @@ def main():
             sem_campos = not campos
             if sem_campos:  # item veio do app sem campos: o gravar.py cria os que receberem valor
                 campos = ['Material', 'Cor', 'Estado', 'Avarias']
+                # aparelhos (256: ar, lava-louça, lava e seca, adega, câmera ficaram sem Funcionamento/Marca)
+                if any(k in sem_acento(nome_it.lower()) for k in APARELHOS):
+                    campos = ['Material', 'Cor', 'Funcionamento', 'Marca', 'Estado', 'Avarias']
             # vídeos: quadros espalhados entram no painel do item (4 no padrão, 8 na atenção) + duração e som
             vt, vinfo = tiles_video(vids, f'{idx}_{n}', f'{n}.{nome_it[:10]}', 4 if classe == 'padrao' else 8)
             tarefa['itens'].append({'n': n, 'amb_ite_codigo': it['amb_ite_codigo'], 'item': nome_it, 'qtd': it['amb_ite_quantidade'],
