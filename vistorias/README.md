@@ -246,3 +246,16 @@ Códigos de campo: Material 1, Pintura 2, Cor 3, Funcionamento 4, Marca 5, Estad
   1ª leva 15 leves + 5 fortes de estrutura, os outros fortes com as suspeitas do leve no prompt; objetos vistos pelos fortes de
   estrutura criados por SendMessage aos fortes já parados. Aparelhos que vieram do app sem campos (ar e lava-louça da Cozinha, lava e
   seca, adega, câmera) ficaram sem Funcionamento/Marca: completados no fim; `preparar.py` passou a pedir esses campos para aparelhos.
+- 257 (Casa Chácara Flora, 22/12): 23 cômodos (Área Técnica e Pergolado vieram sem itens), 347 itens, 339 preenchidos, ~1500
+  gravações sem erro; 40 criados (9 na Área Técnica: filtro/bomba da piscina como "maquinas", bomba de calor, registros, quadro; 4 no
+  Pergolado; área gourmet com armário aéreo, cuba, torneira, caixas de som, roteador e prendedores; rodapés com grega e guarda-corpos
+  de ferro e de vidro na Sala; porta, prendedor e porta de vidro na Cozinha). **Notas do Eduardo** com nomes de acabamento (piso
+  "Porcelanato Acrópole", rack "chateou blanc, fábrica klainer, pedra amazonita", escada "Piso Travertino", cinema "Porcelanato
+  líquido", fogão e portão "não funciona"): **nunca apagar nem trocar** (pedido dele no meio do trabalho) — os campos seguiram o que
+  ele escreveu (Travertino, "MDF, Mármore", "não funcionando"...) e o que o agente queria dizer a mais entrou como nota NOVA
+  (JSON só com "nota", `gravar.py --sobrescrever`, que acrescenta). Pisos iguais ao da Sala (Cozinha, Corredor, Área de serviço)
+  ganharam a nota "Porcelanato Acrópole, o mesmo piso da Sala." só depois de comparados lado a lado no zoom com 2 fotos de
+  referência (`regras_257.md`); os parecidos (Banheiros 12 e 16) ficaram sem o nome. Sem foto, só com nota: tomadas/interruptor
+  da frente, Corredor e Banheiro 8, aquecedor da Área de serviço, TV do Quarto 15, porta papel do Banheiro 16; colchões cobertos.
+  Marcas fora da lista (Nautilus, Calixa, Tuboar, Elber, Margirius, Albacete) só na nota. Observação geral com texto de teste: não
+  mexida. Agent tool: 21 leves + ~30 fortes (Sala em 3, Área externa dos fundos em 4, Cozinha, frente, Quarto 13 e Sacada 17 em 2).
